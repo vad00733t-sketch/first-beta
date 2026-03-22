@@ -1,0 +1,107 @@
+body {
+    background-color: #000000;
+    color: #ffffff;
+    font-family: sans-serif;
+    margin: 0;
+    text-align: center;
+}
+
+header {
+    border-bottom: 2px solid #ffcc00;
+    padding: 20px;
+}
+
+nav {
+    margin: 20px;
+    padding: 10px;
+}
+
+nav a {
+    color: #ffcc00;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffffff;
+}
+
+.container {
+    width: 90%;
+    margin: 0 auto;
+}
+
+/* Стиль для вікна з контентом */
+iframe {
+    width: 100%;
+    height: 500px;
+    border: 1px solid #ffcc00; /* Жовтий контур вікна */
+    background-color: #111111;
+}
+
+footer {
+    margin-top: 20px;
+    color: #555;
+}
+
+/* Основний контейнер блоку */
+.promo-block {
+    margin-top: 40px;
+    padding: 30px;
+    border: 2px solid #ffcc00; /* Жовтий контур */
+    background-color: #111;
+    border-radius: 8px;
+}
+
+/* Контейнер для флексу */
+.promo-content {
+    display: flex;
+    align-items: center; /* Центрування по вертикалі */
+    gap: 30px;           /* Відстань між фото та текстом */
+}
+
+/* Стиль для зображення */
+.promo-image img {
+    width: 350px;        /* Фіксована ширина для іконки/прев'ю */
+    height: 350px;
+    object-fit: cover;   /* Щоб фото не розтягувалося */
+    border: 1px solid #ffffff; /* Білий контур навколо фото */
+    display: block;
+}
+
+/* Блок з текстом */
+.promo-info {
+    flex: 1;             /* Займає весь вільний простір */
+    text-align: center;  /* Текст по центру */
+}
+
+.promo-info h3 {
+    color: #ffcc00;
+    margin: 0 0 20px 0;
+	text-align: center;
+}
+
+
+/* Кнопка */
+.promo-button {
+    display: inline-block;
+    padding: 8px 20px;
+    border: 1px solid #ffcc00;
+    color: #ffcc00;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.promo-button:hover {
+    background-color: #ffcc00;
+    color: #000;
+}
+
+/* Адаптивність: якщо екран малий, картинка стане зверху */
+@media (max-width: 600px) {
+    .promo-content {
+        flex-direction: column;
+    }
+}
